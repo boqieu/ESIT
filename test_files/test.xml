@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<EtherCATInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="D:\TwinCAT\Io\EtherCAT\EtherCATInfo.xsd" Version="1.8">
+	<Vendor>
+		<Id>#x929</Id>
+		<Name>TSV_Topstar</Name>
+	</Vendor>
+</EtherCATInfo>
